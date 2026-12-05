@@ -1,4 +1,17 @@
-# KubeMonitor Releases
+
+<p align="center">
+  <img src="assets/logo.png" width="128" alt="KubeMonitor logo">
+</p>
+<h1 align="center">KubeMonitor</h1>
+<p align="center">
+  <em>Fast, read-only desktop app for watching Kubernetes clusters</em>
+</p>
+<p align="center">
+  <a href="https://github.com/govind0229/kubemonitor-releases/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/govind0229/kubemonitor-releases"></a>
+  <a href="https://github.com/govind0229/kubemonitor-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/govind0229/kubemonitor-releases/total"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/platforms-macOS%20%7C%20Linux%20%7C%20Windows-blue">
+  <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-orange">
+</p>
 
 Prebuilt binaries for **KubeMonitor** — a fast, read-only desktop app for watching Kubernetes clusters. Native egui interface written in Rust; talks to the API directly — no kubectl needed. It only ever makes list, watch, get and log requests: nothing is written to a cluster.
 
