@@ -10,9 +10,10 @@ Grab the latest asset for your platform from [Releases](https://github.com/govin
 
 | Platform | Asset | Notes |
 |----------|-------|-------|
-| macOS | `KubeMonitor-macos.zip` | `.app` bundle, macOS 11+ |
-| Linux | `kube-monitor-linux-x86_64` | single binary |
-| Windows | `kube-monitor-windows-x86_64.exe` | single binary |
+| macOS (Apple Silicon) | `KubeMonitor-macos-arm64.zip` | `.app` bundle, macOS 11+ |
+| macOS (Apple Silicon) | `kube-monitor-macos-arm64` | CLI binary only |
+| Linux | `kube-monitor-linux-x86_64` | single binary, planned |
+| Windows | `kube-monitor-windows-x86_64.exe` | single binary, planned |
 
 ## Install
 
@@ -110,7 +111,8 @@ Tag and publish from this repository:
 git tag vX.Y.Z
 git push origin vX.Y.Z
 gh release create vX.Y.Z \
-  KubeMonitor-macos.zip \
+  KubeMonitor-macos-arm64.zip \
+  kube-monitor-macos-arm64 \
   kube-monitor-linux-x86_64 \
   kube-monitor-windows-x86_64.exe \
   --generate-notes
